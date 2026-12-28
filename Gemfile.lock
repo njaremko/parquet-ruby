@@ -18,9 +18,9 @@ GEM
     rake (13.2.1)
     rake-compiler (1.2.9)
       rake
-    rake-compiler-dock (1.9.1)
-    rb_sys (0.9.110)
-      rake-compiler-dock (= 1.9.1)
+    rake-compiler-dock (1.12.0)
+    rb_sys (0.9.130)
+      rake-compiler-dock (= 1.12.0)
 
 PLATFORMS
   arm64-darwin-23
@@ -38,4 +38,4 @@ DEPENDENCIES
   rb_sys (~> 0.9.56)
 
 BUNDLED WITH
-   2.6.6
+  4.1.4
